@@ -1,1 +1,10 @@
 
+{
+  "name": "Mehmet CloudStream",
+  "description": "Mehmet'in kişisel CloudStream deposu",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/beleiyi01-cmd/Mehmet-CloudStream/builds/plugins.json"
+  ]
+}
+
